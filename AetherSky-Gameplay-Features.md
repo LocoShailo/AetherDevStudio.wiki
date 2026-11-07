@@ -66,4 +66,4 @@ separate-inventory:
 - Players with `aether.inventory.bypass` keep one shared inventory. This permission is **not** given to OPs automatically.
 - Together with `island.respawn-on-island: true`, players who die on their island respawn there and keep using the Island Inventory.
 
-> **Turning the feature on later:** a player's current inventory becomes the inventory of the world they are in at that moment. Tell players to empty their inventory at spawn first if you enable this on a running server.
+> **Turning the feature on later:** a player's current items become the inventory of the world they are in at that moment. A player who is on their island when you enable it keeps those items as their Island Inventory and starts with an empty Normal Inventory at spawn.
