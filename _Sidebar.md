@@ -1,5 +1,18 @@
 **[[Home|Home]]**
 
+**AetherGrid**
+* [[Overview|AetherGrid]]
+* [[Player Guide|AetherGrid-Player-Guide]]
+* [[Modules|AetherGrid-Modules]]
+* [[Synergies, Power & Essence|AetherGrid-Synergies]]
+* [[Installation & Updating|AetherGrid-Installation]]
+* [[Commands & Permissions|AetherGrid-Commands]]
+* [[Configuration|AetherGrid-Configuration]]
+* [[Custom Modules & Synergies|AetherGrid-Custom-Modules]]
+* [[Storage & Performance|AetherGrid-Storage]]
+* [[Developer Guide|AetherGrid-Developer-Guide]]
+* [[Troubleshooting & FAQ|AetherGrid-Troubleshooting]]
+
 **AetherPermissions**
 * [[Overview|AetherPermissions]]
 * [[Installation|AetherPermissions-Installation]]
